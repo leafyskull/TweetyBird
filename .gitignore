@@ -1,0 +1,18 @@
+# IDE files
+.vscode/
+
+# Build files
+.pio/
+build/
+
+# Python files
+__pycache__/
+.venv/
+
+# Environment variables and secrets
+.env
+secrets.h
+
+# OS files
+.DS_Store
+Thumbs.db
